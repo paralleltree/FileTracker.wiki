@@ -4,7 +4,7 @@ Welcome to the FileTracker wiki!
 FileTrackerの解説Wikiです。
 
 ## 現行バージョン
- * 現行バージョンは[v1.0 Alpha](/paralleltree/FileTracker/releases/tag/v1.0.0.0)です。
+ * 現行バージョンは[v1.0 Alpha Rev.2](/paralleltree/FileTracker/releases/tag/v1.0.0.1)です。
  * 次期バージョンの開発状況は[こちら](/paralleltree/FileTracker/milestones/v1.0.1.0)です。
  * 現在のタスク一覧は[こちら](/paralleltree/FileTracker/issues)です。
 
