@@ -9,6 +9,7 @@ FileTrackerの解説Wikiです。
  * 現在のタスク一覧は[こちら](/paralleltree/FileTracker/issues)です。
 
 ## 目次
+ * [FileTrackerとは](About)
  * [導入](Installing)
  * [使い方](Usage)
   - [例外レポーター](Reporter)
